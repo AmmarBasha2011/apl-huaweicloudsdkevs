@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة huaweicloudsdkevs للغة APL
 
 مكتبة huaweicloudsdkevs للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `huaweicloudsdkevs`.
